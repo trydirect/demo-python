@@ -9,7 +9,7 @@ from fastapi.responses import HTMLResponse
 
 app = FastAPI(title="demo-python")
 
-BUILD = "build 1"
+BUILD = "build 2"
 
 
 @app.get("/", response_class=HTMLResponse)
